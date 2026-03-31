@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Aryan Gulia
 
-<!--
-**aryangulia102-glitch/aryangulia102-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE (AI/ML) Student
+💻 Learning Python & Data Structures and Algorithms
+🚀 Building real-world projects to become a software engineer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Skills
+
+* Python
+* Data Structures & Algorithms (Learning)
+* Git & GitHub
+
+---
+
+## 📂 Projects
+
+* 🎓 Student Management System (CLI based, CRUD + File Handling)
+
+---
+
+## 📈 Goals
+
+* Crack a top tech company
+* Master DSA
+* Build strong real-world projects
+
+---
